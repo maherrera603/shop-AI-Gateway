@@ -40,6 +40,9 @@ public class RouteConfig {
                 .route("catalog-products", route -> route
                         .path("/api/v1/products/**")
                         .uri(catalogService))
+                .route("catalog-images", route -> route
+                        .path("/api/v1/images/**")
+                        .uri(catalogService))
                 .route("catalog-dashboard", route -> route
                         .path("/api/v1/dashboard/**")
                         .uri(catalogService))
